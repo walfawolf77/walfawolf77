@@ -1,3 +1,4 @@
 0106. 🎨 style: reformat files with black
 0221. ✨ feat: add user authentication
 0880. 🐛 fix: fix broken CSS in mobile view
+0957. 🐛 fix: fix null pointer exception on login
