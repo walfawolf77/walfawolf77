@@ -22,3 +22,4 @@
 0170. ✅ test: increase coverage on auth module
 0663. 🚀 perf: reduce image load time
 0044. ✅ test: add unit test for quiz service
+0917. ✅ test: add integration test for /submit endpoint
