@@ -23,3 +23,4 @@
 0663. 🚀 perf: reduce image load time
 0044. ✅ test: add unit test for quiz service
 0917. ✅ test: add integration test for /submit endpoint
+0594. 🎨 style: reformat files with black
