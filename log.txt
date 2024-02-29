@@ -24,3 +24,4 @@
 0044. ✅ test: add unit test for quiz service
 0917. ✅ test: add integration test for /submit endpoint
 0594. 🎨 style: reformat files with black
+0722. 📚 docs: add API usage examples
