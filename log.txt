@@ -30,3 +30,4 @@
 0312. ✨ feat: add user authentication
 0937. 🐛 fix: handle 500 error in quiz API
 0855. 🎨 style: reformat files with black
+0090. ✅ test: increase coverage on auth module
