@@ -29,3 +29,4 @@
 0520. 🐛 fix: fix null pointer exception on login
 0312. ✨ feat: add user authentication
 0937. 🐛 fix: handle 500 error in quiz API
+0855. 🎨 style: reformat files with black
