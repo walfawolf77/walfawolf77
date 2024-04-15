@@ -32,3 +32,4 @@
 0855. 🎨 style: reformat files with black
 0090. ✅ test: increase coverage on auth module
 0487. 🎨 style: reformat files with black
+0571. 🔧 refactor: clean up auth middleware
