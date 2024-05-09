@@ -40,3 +40,4 @@
 0829. 🔧 refactor: organize models into subfolders
 0464. 🎨 style: remove trailing whitespace
 0093. ✅ test: add unit test for quiz service
+0603. 🐛 fix: fix broken CSS in mobile view
