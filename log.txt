@@ -46,3 +46,4 @@
 0906. 📚 docs: add API usage examples
 0976. ✨ feat: implement quiz timer feature
 0849. 🐛 fix: correct typo in registration form
+0136. 🚀 perf: lazy-load components
