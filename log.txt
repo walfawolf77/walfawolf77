@@ -51,3 +51,4 @@
 0512. 🚀 perf: reduce image load time
 0490. ✨ feat: create admin dashboard
 0658. 🎨 style: rename variables for clarity
+0989. 📚 docs: write FAQ section
