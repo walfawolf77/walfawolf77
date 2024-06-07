@@ -52,3 +52,4 @@
 0490. ✨ feat: create admin dashboard
 0658. 🎨 style: rename variables for clarity
 0989. 📚 docs: write FAQ section
+0337. 📚 docs: document token refresh logic
