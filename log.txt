@@ -58,3 +58,4 @@
 0651. ✨ feat: enable dark mode toggle
 0448. 🐛 fix: correct typo in registration form
 0893. 🐛 fix: handle 500 error in quiz API
+0637. 🎨 style: apply consistent indentation
