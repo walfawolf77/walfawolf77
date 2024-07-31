@@ -60,3 +60,4 @@
 0893. 🐛 fix: handle 500 error in quiz API
 0637. 🎨 style: apply consistent indentation
 0754. 🐛 fix: handle 500 error in quiz API
+0570. 🎨 style: apply consistent indentation
