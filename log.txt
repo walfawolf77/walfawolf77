@@ -62,3 +62,4 @@
 0754. 🐛 fix: handle 500 error in quiz API
 0570. 🎨 style: apply consistent indentation
 0468. 📚 docs: update README with setup steps
+0245. 🐛 fix: resolve issue with date parsing
