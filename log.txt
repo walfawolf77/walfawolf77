@@ -65,3 +65,4 @@
 0245. 🐛 fix: resolve issue with date parsing
 0765. ♻️ chore: clean up unused files
 0656. 🎨 style: apply consistent indentation
+0583. ✅ test: increase coverage on auth module
