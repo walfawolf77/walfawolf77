@@ -66,3 +66,4 @@
 0765. ♻️ chore: clean up unused files
 0656. 🎨 style: apply consistent indentation
 0583. ✅ test: increase coverage on auth module
+0940. 📚 docs: document token refresh logic
