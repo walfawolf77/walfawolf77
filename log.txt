@@ -68,3 +68,4 @@
 0583. ✅ test: increase coverage on auth module
 0940. 📚 docs: document token refresh logic
 0894. ✅ test: add integration test for /submit endpoint
+0702. ✨ feat: add user authentication
