@@ -70,3 +70,4 @@
 0894. ✅ test: add integration test for /submit endpoint
 0702. ✨ feat: add user authentication
 0579. 📚 docs: clarify environment setup
+0295. 🎨 style: remove trailing whitespace
