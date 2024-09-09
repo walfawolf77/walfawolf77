@@ -71,3 +71,4 @@
 0702. ✨ feat: add user authentication
 0579. 📚 docs: clarify environment setup
 0295. 🎨 style: remove trailing whitespace
+0922. 📚 docs: write FAQ section
