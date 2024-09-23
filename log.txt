@@ -77,3 +77,4 @@
 0766. 🎨 style: reformat files with black
 0852. ✨ feat: enable dark mode toggle
 0961. 📚 docs: add API usage examples
+0926. 🔧 refactor: organize models into subfolders
