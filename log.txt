@@ -81,3 +81,4 @@
 0652. 🔧 refactor: organize models into subfolders
 0841. 🚀 perf: optimize database query for quiz results
 0910. 🎨 style: remove trailing whitespace
+0175. 📚 docs: add API usage examples
