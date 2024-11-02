@@ -88,3 +88,4 @@
 0873. 🚀 perf: cache repeated calculations
 0444. ✅ test: add unit test for quiz service
 0407. 🚀 perf: cache repeated calculations
+0110. 🐛 fix: prevent crash on empty input
