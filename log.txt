@@ -90,3 +90,4 @@
 0407. 🚀 perf: cache repeated calculations
 0110. 🐛 fix: prevent crash on empty input
 0585. 🚀 perf: lazy-load components
+0263. 📚 docs: add API usage examples
