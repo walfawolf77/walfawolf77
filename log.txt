@@ -91,3 +91,4 @@
 0110. 🐛 fix: prevent crash on empty input
 0585. 🚀 perf: lazy-load components
 0263. 📚 docs: add API usage examples
+0308. 🚀 perf: reduce image load time
