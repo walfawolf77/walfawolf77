@@ -92,3 +92,4 @@
 0585. 🚀 perf: lazy-load components
 0263. 📚 docs: add API usage examples
 0308. 🚀 perf: reduce image load time
+0736. 🐛 fix: fix null pointer exception on login
