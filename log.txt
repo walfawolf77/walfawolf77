@@ -94,3 +94,4 @@
 0308. 🚀 perf: reduce image load time
 0736. 🐛 fix: fix null pointer exception on login
 0558. ✨ feat: enable dark mode toggle
+0254. 🚀 perf: reduce image load time
