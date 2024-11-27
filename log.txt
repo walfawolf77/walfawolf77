@@ -96,3 +96,4 @@
 0558. ✨ feat: enable dark mode toggle
 0254. 🚀 perf: reduce image load time
 0128. ♻️ chore: rename env.example
+0580. ♻️ chore: bump dependencies
