@@ -103,3 +103,4 @@
 0670. ✨ feat: add export to CSV option
 0033. 🎨 style: apply consistent indentation
 0198. 📚 docs: clarify environment setup
+0092. 🚀 perf: reduce image load time
