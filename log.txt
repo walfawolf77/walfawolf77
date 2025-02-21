@@ -117,3 +117,4 @@
 0868. ✅ test: add unit test for quiz service
 0716. ✨ feat: implement quiz timer feature
 0779. 🔧 refactor: organize models into subfolders
+0788. 📚 docs: add API usage examples
