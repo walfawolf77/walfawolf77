@@ -120,3 +120,4 @@
 0788. 📚 docs: add API usage examples
 0411. ✅ test: add unit test for quiz service
 0611. ✅ test: test user registration edge cases
+0859. ✨ feat: create admin dashboard
