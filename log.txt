@@ -128,3 +128,4 @@
 0396. 🔧 refactor: split large controller into smaller functions
 0748. 🚀 perf: optimize database query for quiz results
 0807. 🔧 refactor: remove redundant code blocks
+0330. ✅ test: test user registration edge cases
