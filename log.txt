@@ -129,3 +129,4 @@
 0748. 🚀 perf: optimize database query for quiz results
 0807. 🔧 refactor: remove redundant code blocks
 0330. ✅ test: test user registration edge cases
+0860. 🔧 refactor: organize models into subfolders
