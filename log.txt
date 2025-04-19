@@ -132,3 +132,4 @@
 0860. 🔧 refactor: organize models into subfolders
 0554. 📚 docs: improve code comments in utils
 0267. 📚 docs: improve code comments in utils
+0772. 🐛 fix: fix null pointer exception on login
