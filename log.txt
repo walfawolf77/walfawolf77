@@ -135,3 +135,4 @@
 0772. 🐛 fix: fix null pointer exception on login
 0371. ✅ test: add integration test for /submit endpoint
 0478. 🐛 fix: resolve issue with date parsing
+0817. 🔧 refactor: remove redundant code blocks
