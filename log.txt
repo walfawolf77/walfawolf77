@@ -138,3 +138,4 @@
 0817. 🔧 refactor: remove redundant code blocks
 0390. 🎨 style: standardize quote style
 0261. 🔧 refactor: refactor quiz grading logic
+0178. ✨ feat: support email verification
