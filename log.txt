@@ -140,3 +140,4 @@
 0261. 🔧 refactor: refactor quiz grading logic
 0178. ✨ feat: support email verification
 0866. 📚 docs: add API usage examples
+0617. ✨ feat: support email verification
