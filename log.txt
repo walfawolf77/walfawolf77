@@ -141,3 +141,4 @@
 0178. ✨ feat: support email verification
 0866. 📚 docs: add API usage examples
 0617. ✨ feat: support email verification
+0534. 🔧 refactor: split large controller into smaller functions
