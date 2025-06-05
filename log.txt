@@ -142,3 +142,4 @@
 0866. 📚 docs: add API usage examples
 0617. ✨ feat: support email verification
 0534. 🔧 refactor: split large controller into smaller functions
+0045. 🎨 style: apply consistent indentation
