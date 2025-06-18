@@ -145,3 +145,4 @@
 0045. 🎨 style: apply consistent indentation
 0380. 🐛 fix: fix null pointer exception on login
 0669. ✨ feat: enable dark mode toggle
+0426. ✅ test: add integration test for /submit endpoint
