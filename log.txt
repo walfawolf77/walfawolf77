@@ -154,3 +154,4 @@
 0001. 🚀 perf: cache repeated calculations
 0191. 🔧 refactor: refactor quiz grading logic
 0203. 🚀 perf: lazy-load components
+0450. 🐛 fix: fix broken CSS in mobile view
