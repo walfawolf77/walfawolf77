@@ -155,3 +155,4 @@
 0191. 🔧 refactor: refactor quiz grading logic
 0203. 🚀 perf: lazy-load components
 0450. 🐛 fix: fix broken CSS in mobile view
+0949. 📚 docs: write FAQ section
