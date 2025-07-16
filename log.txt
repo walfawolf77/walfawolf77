@@ -156,3 +156,4 @@
 0203. 🚀 perf: lazy-load components
 0450. 🐛 fix: fix broken CSS in mobile view
 0949. 📚 docs: write FAQ section
+0953. 🎨 style: remove trailing whitespace
