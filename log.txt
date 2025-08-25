@@ -168,3 +168,4 @@
 0358. 🚀 perf: reduce image load time
 0076. 🎨 style: reformat files with black
 0127. 🐛 fix: fix null pointer exception on login
+0477. 🐛 fix: fix broken CSS in mobile view
