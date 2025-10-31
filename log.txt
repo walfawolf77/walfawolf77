@@ -187,3 +187,4 @@
 0143. ✨ feat: implement quiz timer feature
 0449. ✅ test: add unit test for quiz service
 0614. 🚀 perf: reduce image load time
+0152. ✨ feat: add user authentication
