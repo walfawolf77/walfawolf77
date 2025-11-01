@@ -188,3 +188,4 @@
 0449. ✅ test: add unit test for quiz service
 0614. 🚀 perf: reduce image load time
 0152. ✨ feat: add user authentication
+0731. 🎨 style: standardize quote style
