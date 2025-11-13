@@ -191,3 +191,4 @@
 0731. 🎨 style: standardize quote style
 0456. 🚀 perf: optimize database query for quiz results
 0008. 🚀 perf: reduce image load time
+0497. 🔧 refactor: refactor quiz grading logic
