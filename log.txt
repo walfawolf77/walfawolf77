@@ -193,3 +193,4 @@
 0008. 🚀 perf: reduce image load time
 0497. 🔧 refactor: refactor quiz grading logic
 0883. 📚 docs: improve code comments in utils
+0461. ✨ feat: add user authentication
