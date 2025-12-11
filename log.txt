@@ -197,3 +197,4 @@
 0967. ♻️ chore: add GitHub actions badge
 0839. 🎨 style: apply consistent indentation
 0850. ♻️ chore: rename env.example
+0548. 📚 docs: write FAQ section
